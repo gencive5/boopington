@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" id="favicon" type="image/x-icon" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
      <meta name="description" content="Photographer based in Talence" />
     <title>boopington</title>
@@ -17,6 +17,9 @@
       const mmdd = (month + 1) * 100 + day;
       const isThemeB = mmdd >= 320 && mmdd <= 922;
       document.documentElement.classList.add(isThemeB ? 'theme-b' : 'theme-a');
+
+      const favicon = document.getElementById('favicon');
+      favicon.href = isThemeB ? '/favicon-b.ico' : '/favicon-a.ico';
     })();
     </script>
     <script type="module" src="/src/main.jsx"></script>

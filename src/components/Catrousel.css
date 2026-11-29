@@ -42,7 +42,7 @@
   object-fit: cover;
   object-position: center;
   display: block;
-  filter: saturate(200%) invert(18%) saturate(121%) hue-rotate(32deg) brightness(129%) contrast(123%);
+  filter: var(---filter);
 }
 
 
@@ -67,8 +67,8 @@
   text-decoration: none;
   z-index: 998;
   font-family: 'geist-regular';
-  font-size: 1rem;
-  color: #AA0A27;
+  font-size: 1.1rem;
+  color: var(---scroll-text);
   letter-spacing: 0.2rem;
 }
 
@@ -88,7 +88,7 @@
   height: auto;
   z-index: 1000;
   padding: 0.1rem;
-  fill: var(---text-color);
+  fill: var(---main-color);
 }
 
 .boop-btn.active {
