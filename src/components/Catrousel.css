@@ -1,6 +1,5 @@
 /* CAROUSEL */
 
-
 .carousel-control-prev,
 .carousel-control-next {
   display: none !important;
@@ -42,7 +41,7 @@
   object-fit: cover;
   object-position: center;
   display: block;
-  filter: var(---filter);
+  filter: var(--filter);
 }
 
 
@@ -58,7 +57,7 @@
 
 .scroll-txt {
   position: fixed;
-  bottom: 1.5rem;
+  bottom: 2rem;
   left: 0;
   right: 0;
   margin: 0;
@@ -69,7 +68,7 @@
   z-index: 998;
   font-family: 'geist-regular';
   font-size: 1.1rem;
-  color: var(---scroll-text);
+  color: var(--scroll-text);
   letter-spacing: 0.2rem;
 }
 
@@ -89,7 +88,7 @@
   height: auto;
   z-index: 1000;
   padding: 0.1rem;
-  fill: var(---main-color);
+  fill: var(--main-color);
 }
 
 .boop-btn.active {
