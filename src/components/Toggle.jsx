@@ -1,6 +1,6 @@
 import '../App.css';
 import { useState } from 'react';
-import Logo from '../assets/logos/LB-orange-popsicle.svg?react';
+import Logo from '../assets/logos/logok.svg?react';
 
 function Toggle(){
 
