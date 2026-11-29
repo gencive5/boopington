@@ -9,6 +9,17 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+    (function () {
+      const now = new Date();
+      const month = now.getMonth();
+      const day = now.getDate();
+      const mmdd = (month + 1) * 100 + day;
+      const isThemeB = mmdd >= 320 && mmdd <= 922;
+      document.documentElement.classList.add(isThemeB ? 'theme-b' : 'theme-a');
+    })();
+    </script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
+

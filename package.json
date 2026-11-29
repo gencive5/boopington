@@ -14,7 +14,8 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^6.0.5"
+    "@vitejs/plugin-react": "^6.0.5",
+    "vite-plugin-svgr": "^5.2.0"
   },
   "overrides": {
     "escodegen": "npm:@javascript-obfuscator/escodegen"

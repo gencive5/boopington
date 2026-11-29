@@ -1,6 +1,6 @@
 import '../App.css';
 import { useState } from 'react';
-import logo from '../assets/logos/LB-orange-popsicle.svg';
+import Logo from '../assets/logos/LB-orange-popsicle.svg?react';
 
 function Toggle(){
 
@@ -13,7 +13,7 @@ function Toggle(){
     let stateCheck = btnState ? 'active' : '';
 
 return(
-    <img src={logo} alt="Logo" 
+    <Logo
     className={`boop-btn ${stateCheck}`}
     onClick={handleClick}
     />
