@@ -1,10 +1,13 @@
 .theme-a {
   ---text-color: #FC7814;
   ---filter: saturate(200%) invert(18%) saturate(121%) hue-rotate(32deg) brightness(129%) contrast(123%);
+  ---background: #8c80dd;
 }
 
 .theme-b {
   ---text-color: #CE1717;
+  ---filter: saturate(200%) invert(18%) saturate(121%) hue-rotate(62deg) brightness(129%) contrast(123%);
+  ---background: #b2dd80;
 }
 
 
@@ -51,7 +54,7 @@ html, body {
 }
 
 body {
-  background: #8c80dd;
+  background: var(---background);
   padding: 0;
   margin: 0;
   font-family: 'geist-regular', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -72,7 +75,7 @@ a { color: inherit; text-decoration: none; }
   justify-content: center;
   position: fixed; 
   overflow: hidden; 
-  background: #8c80dd;
+  background: var(---background);
   padding: 0 !important;   
   margin: 0 !important;
   max-width: 100%;
@@ -95,7 +98,7 @@ a { color: inherit; text-decoration: none; }
   z-index: 998;
   font-family: 'geist-black-italic';
   font-size: 1rem;
-  color: #FC7814;
+  color: var(---text-color);
 }
 
 @media screen and (max-width: 769px) {
@@ -133,7 +136,7 @@ a { color: inherit; text-decoration: none; }
   z-index: 888;
   font-family: 'geist-black-italic';
   font-size: 2rem;
-  color: #FC7814;
+  color: var(---text-color);
 }
 
 @media screen and (max-width: 769px) {
@@ -154,7 +157,7 @@ a { color: inherit; text-decoration: none; }
   z-index: 1;
   font-family: 'geist-black';
   font-size: 1rem;
-  color: #FC7814;
+  color: var(---text-color);
   z-index: 9000;
   cursor: pointer;
 }
@@ -175,3 +178,6 @@ F05442   orange tango
 DA321C   mandarin red 
 CE1717   cherry 
 CE2939   tomato */
+
+
+/* #F25C05 */

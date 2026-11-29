@@ -3,7 +3,7 @@
   <defs>
     <style>
       .cls-1 {
-        fill: #fc7814;
+        fill="currentColor";
         fill-rule: evenodd;
       }
     </style>
