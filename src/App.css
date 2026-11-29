@@ -6,9 +6,9 @@
 }
 
 .theme-b {
-  ---main-color: #CE1717;
+  ---main-color: #CE2939;
   ---filter: saturate(200%) invert(18%) saturate(121%) hue-rotate(82deg) brightness(129%) contrast(123%);
-  ---background: #b2dd80;
+  ---background: #ace966;
   ---scroll-text: #00bbff;
 }
 
